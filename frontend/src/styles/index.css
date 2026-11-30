@@ -1,0 +1,53 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/noto-kufi-arabic";
+
+/* Brand: royal blue from the Pharmaplast logo + the old theme's navy. */
+@theme {
+  --color-brand-50: #eef0fa;
+  --color-brand-100: #dde1f4;
+  --color-brand-200: #bcc4ea;
+  --color-brand-300: #8e9bda;
+  --color-brand-400: #5f6fc6;
+  --color-brand-500: #3d4fb1;
+  --color-brand-600: #28358a;
+  --color-brand-700: #222d74;
+  --color-brand-800: #1c255d;
+  --color-brand-900: #161d49;
+  --color-navy: #2d4e71;
+  --color-mint-50: #ecf8f5;
+  --color-mint-500: #1f9e8a;
+  /* Green of the old "Browse categories" button */
+  --color-leaf-500: #26a269;
+  --color-leaf-600: #1f8f5b;
+  --font-sans: "Inter Variable", "Noto Kufi Arabic Variable", ui-sans-serif, system-ui, sans-serif;
+}
+
+html[dir="rtl"] body {
+  font-family: "Noto Kufi Arabic Variable", "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #1f2937;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand-500);
+  outline-offset: 2px;
+}
+
+/* Product information imported from WordPress (and edited in the admin) is HTML. */
+.rich-text { line-height: 1.75; color: #374151; }
+.rich-text > * + * { margin-top: 0.85em; }
+.rich-text h2, .rich-text h3, .rich-text h4 { font-weight: 600; color: #111827; margin-top: 1.4em; }
+.rich-text ul { list-style: disc; padding-inline-start: 1.4em; }
+.rich-text ol { list-style: decimal; padding-inline-start: 1.4em; }
+.rich-text li + li { margin-top: 0.35em; }
+.rich-text a { color: var(--color-brand-600); text-decoration: underline; text-underline-offset: 2px; }
+.rich-text strong, .rich-text b { color: #111827; font-weight: 600; }
+.rich-text img { max-width: 100%; height: auto; border-radius: 0.5rem; margin-inline: auto; }
+.rich-text table { width: 100%; border-collapse: collapse; font-size: 0.9em; display: block; overflow-x: auto; }
+.rich-text th, .rich-text td { border: 1px solid #e5e7eb; padding: 0.5em 0.75em; text-align: start; }
+.rich-text th { background: #f9fafb; }

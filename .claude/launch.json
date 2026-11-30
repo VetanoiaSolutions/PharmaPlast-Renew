@@ -1,0 +1,18 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "pharma-api",
+      "runtimeExecutable": "dotnet",
+      "runtimeArgs": ["run", "--project", "D:/pharma-new/backend/src/Pharmaplast.API", "--launch-profile", "http", "--no-launch-profile-arguments"],
+      "port": 5100,
+      "url": "http://localhost:5100"
+    },
+    {
+      "name": "pharma-web",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "D:/pharma-new/frontend", "run", "dev"],
+      "port": 5173
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# Local machine only: PostgreSQL data folder, passwords, scratch SQL
+.local/
+# Imported and uploaded images (back these up separately; they are not source code)
+uploads/
+# WordPress database backup: holds customer messages and password hashes
+*.sql
+import-report.txt
+# Reference copy of the template (the real code is in backend/)
+CleanArchTemplate/
+node_modules/
+bin/
+obj/
+.vs/
+*.user
+
+# Analysis of the OLD WordPress site. It describes unfixed security issues of the live site
+# (backdoor path, vulnerable endpoints, mail setup): keep it local, never in a public repository.
+/CLAUDE.md
+/security-review.md
+/api-documentation.md
+/architecture.md
+/database-structure.md
+/development-guide.md
+/plugins-analysis.md
+/project-overview.md

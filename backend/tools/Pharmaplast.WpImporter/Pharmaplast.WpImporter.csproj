@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- One-off migration tool: copies the WordPress catalogue (restored into PostgreSQL) into the new schema. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Pharmaplast.Application\Pharmaplast.Application.csproj" />
+    <ProjectReference Include="..\..\src\Pharmaplast.Infrastructure\Pharmaplast.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
